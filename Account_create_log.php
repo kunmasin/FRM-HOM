@@ -4,7 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LOGIN</title>
-    <link rel="Stylesheet" href="..\FRM - HOM\Account_create.css">
+    <link rel="Stylesheet" href="..\FRM-HOM\Account_create.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/c5355fa9b1.js" crossorigin="anonymous"></script> 
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -36,10 +45,10 @@
 
     <center> 
         <div class="hea">
-        <h1>FARM TO HOME</h1>
-        <p style="color: yellow; text-transform: uppercase;">Order Your Goods Let us get it delivered to you, safe and at a minimal price</p>
+        <h1 class="py-4">FARM TO HOME</h1>
+        <p>Order Your Goods Let us get it delivered to you, safe and at a minimal price</p>
         <ul>
-            <li><a href="..\FRM - HOM\Front_page.php">HOME</a></li>
+            <li><a href="..\FRM-HOM\Front_page.php">HOME</a></li>
             <li><a  href="#foot">ABOUT</a></li>
             <li><a href="#dev">DEVELOPERS</a></li>
         </ul>
@@ -47,23 +56,24 @@
         
         </center>
 
-<div id="foot" class="flow">
+<div id="foot">
         <form class="container" action="Account_create_log.php" method="post" action="<?php htmlspecialchars($_SERVER["PHP_SELF"]); ?>">
-        <h3>LOGIN</h3>
+        <h3 class="text-white">LOGIN</h3>
         <hr>
         <label>Username or Email address:</label><br>
-        <span class="error">*<?php echo $email_Err ?> </span>
         <input class="user" type="email" name="email" placeholder="Enter Your Registred Email Address" <?php echo $email;?>>
+        <span class="error">*<?php echo $email_Err ?> </span>
         <br>
         <label>Password:</label><br>
-        <span class="error">*<?php echo $pass_word_Err ?> </span>
         <input class="user" type="password" name="pass_word" placeholder="Enter Your Registred Password" maxlength="15" <?php echo $pass_word;?>>
+        <span class="error">*<?php echo $pass_word_Err ?> </span>
+
     
         <br>
         <label>Remember Me</label> <input class="remem" type="checkbox">
         <input class="verify" type="submit" value="LOG IN"><br>
-        <a class="lost" href="#lostpass">Can not remember your password ?</a>
-        <p>Hmmm, you are yet to register ? Click on <a class="myA" href="\FRM - HOM\Acoount_create.php";>Register</a> </p>
+        <p class="text-white">Can not remember your password ?</p>
+        <p class="text-white">Hmmm, you are yet to register ? Click on <a class="myA" href="\FRM-HOM\Acoount_create.php";>Register</a> </p>
     </form>
 </div>
 <center>
@@ -107,35 +117,9 @@
         include "connections.php";
 ?>
 
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<div class="lft">
-<div id="about" class="section">
+<div class="container-fluid">
+<div class="row">
+<div id="about" class="section col-lg-4">
     <h3>CONTACT INFO:</h3>
     <p><Address>
         No 50, Kparumogi, Patigi, Kwara State-Nigeria
@@ -145,7 +129,7 @@
     <p>Website: https//farmtohome.com.ng</p>
 </div>
 
-<div id="about" class="section">
+<div id="about" class="section col-lg-4">
     <h3>INFORMATION</h3>
     <p>About us</p>
     <p>Delivery Information</p>
@@ -156,7 +140,7 @@
     <p>Product Links</p>
 </div>
 
-<div id="about" class="section">
+<div id="about" class="section col-lg-4">
     <h3>FOLLOW US</h3>
     <p><a class="lin" href="https://www.facebook.com/oniye.akanbi?mibextid=ZbWKwL"><i class="fa-brands fa-facebook"></i> Facebook</a></p>
     <p><a class="lin" href="https://www.instagram.com/abdul_graphix?igsh=YzljYTk1ODg3Zg=="></i><i class="fa-brands fa-instagram"></i> Instagram</a></p>
@@ -164,6 +148,8 @@
     <p><a class="lin" href="https://www.youtube.com/@oniyeabdullahi4040"><i class="fa-brands fa-youtube"></i> Youtube</a></p>
 </div>
 </div>
+</div>
+
 <footer class="footer">
     <p>&#169 Farm To Home; Powered By: Fruitful_code 2024</p>
 </footer>
